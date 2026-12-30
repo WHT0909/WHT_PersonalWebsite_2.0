@@ -1,196 +1,176 @@
-:root {
-  --bg: #f5f5f5;
-  --panel: #ffffff;
-  --text: #333;
-  --muted: #888;
-  --accent: #000;
+/* Font Awesome 4.7.0 by Dave Gandy, SIL OFL 1.1 (fonts/OFL.txt) */
+@font-face {
+  font-family: FontAwesome;
+  src: url("fonts/fontawesome-webfont.woff2") format("woff2");
+  font-display: block;
 }
 
-body {
-  margin: 0;
-  font-family: 'Poppins', sans-serif;
-  background: var(--bg);
-  color: var(--text);
+.fa {
+  display: inline-block;
+  font: normal normal normal 1em/1 FontAwesome;
 }
 
-.container {
+.fa-bars::before { content: "\f0c9"; }
+.fa-github::before { content: "\f09b"; }
+.fa-envelope::before { content: "\f0e0"; }
+.fa-book::before { content: "\f02d"; }
+.fa-id-card::before { content: "\f2c2"; }
+.fa-star::before { content: "\f005"; }
+.fa-trophy::before { content: "\f091"; }
+.fa-graduation-cap::before { content: "\f19d"; }
+.fa-tasks::before { content: "\f0ae"; }
+.fa-file::before { content: "\f15b"; }
+.fa-fork::before { content: "\f126"; }
+.fa-moon::before { content: "\f186"; }
+.dark .fa-moon::before { content: "\f185"; }
+
+#my-name,
+.timeline-title,
+.timeline-desc,
+.pub .title {
+  margin-bottom: 0;
+}
+
+.social-media { margin-top: 10px; }
+.blog span { background-color: #087c73; }
+.icon-button.blog i { color: #087c73; }
+.icon-button.blog:hover i { color: white; }
+.bio-columns b, .bio-columns strong, .authors strong { font-weight: 700; }
+
+.bio-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.timeline-item { padding-bottom: 12px; }
+.timeline-title { text-wrap: balance; }
+.project-stack {
   display: flex;
-  min-height: 100vh;
-  padding: 20px;
-  gap: 20px;
+  flex-wrap: wrap;
+  gap: 5px 6px;
+  margin: 6px 0 8px;
+  list-style: none;
+  font: 600 0.8125rem/1.5 Consolas, "SFMono-Regular", "Liberation Mono", monospace;
 }
-
-/* Sidebar 居中 */
-.sidebar {
-  width: 220px;
-  background: var(--panel);
-  border-radius: 12px;
-  padding: 30px 20px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center; /* 垂直居中 */
-  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
-  position: relative;
+.project-stack li {
+  padding: 2px 7px;
+  border-radius: 4px;
+  color: #09645d;
+  background: #def2ed;
 }
-
-.logo {
-  font-size: 60px;
-  font-weight: 300;
-  text-align: center;
-  margin-bottom: 40px;
-  margin-top: -100px;
+@media (min-width: 601px) {
+  .timeline-item:nth-child(odd) .project-stack { justify-content: flex-end; }
 }
-
-/* 导航 */
-nav {
-  display: flex;
-  flex-direction: column;
-  gap: 25px;
-  text-align: center;
+.timeline-desc { font-weight: 400; }
+.project-results {
+  margin-top: 6px;
+  font-size: 0.9375rem;
 }
-
-nav a {
-  text-decoration: none;
-  color: var(--muted);
-  font-size: 13px;
-  letter-spacing: 1px;
-  transition: 0.3s;
-}
-
-nav a.active, nav a:hover {
-  color: var(--accent);
-  font-weight: 600;
-}
-
-/* 主题切换 */
-.theme-toggle {
-  margin: 20px 0;
-  background: none;
-  border: none;
-  font-size: 18px;
+.project-results summary {
   cursor: pointer;
+  font-weight: 600;
+  color: #113f7c;
+}
+.project-results summary:hover { text-decoration: underline; }
+.project-results p {
+  margin: 8px 0 0;
+  text-align: left;
+}
+.publications { margin: 20px auto 0; }
+
+.pub .title { font-size: 16px; }
+.pub .authors { font-size: 11pt; }
+.pub .tags {
+  clear: both;
+  font-size: 14px;
+  overflow-wrap: anywhere;
 }
 
-/* 社交与版权固定在底部 */
-.social {
-  position: absolute;
-  bottom: 50px;
-  left: 50%;
-  transform: translateX(-50%);
-  display: flex;
-  gap: 15px;
+.intro-img {
+  max-width: 100%;
+  background: white;
 }
 
-.social a {
-  color: var(--muted);
-  transition: 0.3s;
-}
-
-.social a:hover {
-  color: var(--accent);
-}
-
-.copyright {
-  position: absolute;
-  bottom: 20px;
-  text-align: center;
-  font-size: 11px;
-  color: var(--muted);
-  width: 100%;
-}
-
-/* Main */
-.main {
-  flex: 1;
-  background: var(--panel);
-  border-radius: 12px;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-.content {
-  text-align: center;
-  max-width: 600px;
-  padding: 30px;
-}
-
-.avatar {
-  width: 120px;
-  height: 120px;
-  margin: 0 auto 20px;
-  border-radius: 50%;
-  overflow: hidden;
-}
-
-.avatar img {
-  width: 100%;
-  height: 100%;
+.pub-left > .iavp-logo {
   object-fit: cover;
 }
 
-.lead {
-  font-size: 18px;
-  line-height: 1.8;
-  margin-bottom: 15px;
-  color: var(--text);
+.pub-figure {
+  display: block;
+  max-width: 540px;
+  margin: 0 auto;
+  cursor: zoom-in;
 }
 
-.iam {
-  margin-top: 20px;
-  font-weight: bold;
-  letter-spacing: 2px;
+.pub-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
-/* Dark Mode */
-.dark {
-  --bg: #111;
-  --panel: #1a1a1a;
-  --text: #eee;
-  --muted: #aaa;
-  --accent: #fff;
-}
+#awards { margin-top: 20px; }
+.github-card .meta i { margin-right: 4px; }
+.github-card .meta a { white-space: nowrap; }
 
-.cards {
-  display: flex;
-  flex-direction: column;
-}
+.footer-col-1 { width: calc(35% - 15px); }
+.footer-col-2 { width: calc(25% - 15px); }
+.footer-col { overflow-wrap: anywhere; }
 
-.card {
-  background: var(--panel);
-  padding: 20px 20px;
-  border-radius: 8px;
-  box-shadow: 0 2px 8px rgba(0,0,0,.05);
-  margin-bottom: 24px;
-  border-left: 4px solid var(--accent);
-  width: 900px;
-}
-
-.card h3 {
-  margin: 0;
+#theme-toggle {
+  vertical-align: top;
+  border: none;
+  background: transparent;
+  color: inherit;
   font-size: 20px;
-  font-weight: 600;
-  letter-spacing: 0.2px;
-  text-align: left;
-  display: flex;
-  justify-content: space-between;
-  gap: 15px;
+  height: 3.6rem;
+  cursor: pointer;
 }
 
-.card p {
-  color: var(--accent);
-  font-size: 16px;
-  line-height: 1.5;
-  margin: 10px 0 16px;
-  max-width: 900px;
-  text-align: left;
+.back-to-top.visible { display: block; }
+.back-to-top:visited { color: #087c73; }
+
+@media (max-width: 800px) {
+  .footer-col-1, .footer-col-2 { width: calc(50% - 15px); }
+  .bio-columns { column-gap: 16px; }
+  .timeline-date img { display: block; }
+  .timeline-item:nth-child(odd) img { margin-left: auto; }
 }
 
-.card-link {
-  font-size: 16px;
-  text-decoration: underline; 
-  text-decoration-color: var(--accent); 
-  color: var(--accent);
+@media (max-width: 600px) {
+  .bio-columns { grid-template-columns: 1fr; }
+  .timeline-item:nth-child(odd) img { margin-left: 0; }
+  .footer-col { width: calc(100% - 15px); }
+  .project-results { font-size: 14px; }
+  #pub-filters { display: block; font-size: 16px; }
+  .custom-button { font-size: 16px; }
+  .pub-right > .publish { float: none; }
+  .pub { padding-bottom: 10px; }
+  .back-to-top { font-size: 14px; padding: 10px; bottom: 1em; }
 }
+
+@media (max-width: 360px) {
+  #my-email { font-size: 14px; }
+  #my-name { font-size: 27px; }
+  #pub-filters, .custom-button { font-size: 14px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+/* Preserve the original site's optional dark theme. */
+.dark { background: #15181c; color: #eee; }
+.dark a { color: #91c7ff; }
+.dark .site-nav, .dark .github-card { background: #21262d; }
+.dark .site-nav .page-link, .dark .site-nav .menu-icon,
+.dark .github-card a { color: #eee; }
+.dark .timeline-date, .dark .project-results summary, .dark .custom-button,
+.dark .pub-right > .publish > .place { color: #87caff; }
+.dark .timeline-title, .dark .pub-right > .tags > .tag { color: #ffa298; }
+.dark .project-stack li { color: #94e8d5; background: #173b38; }
+.dark .timeline-body .timeline-item, .dark .github-card { border-color: #9099a5; }
+.dark .timeline-item::before { background: #9099a5; }
+.dark .footer-col-wrapper, .dark .github-card .label,
+.dark .github-card .description, .dark .github-card .meta,
+.dark .github-card .meta a { color: #c2c9d2; }
+.dark .back-to-top { color: #113f7c; }

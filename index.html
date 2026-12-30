@@ -1,48 +1,302 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Wang Haotian – ABOUT</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wang Haotian</title>
+  <meta name="description" content="Wang Haotian – Tianjin University, Medical School of Tianjin University. Research Interests: Brain-computer interface, medical information, machine learning, etc.">
+  <link rel="icon" href="imgs/avatar.png">
+  <link rel="stylesheet" href="main.css">
   <link rel="stylesheet" href="style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <script src="script.js" defer></script>
 </head>
-<body>
-  <div class="container">
-    
-    <!-- Sidebar -->
-    <aside class="sidebar">
-      <div class="logo">W</div>
-      <nav>
-        <a href="index.html" class="active">ABOUT</a>
-        <a href="resume.html">RESUME</a>
-        <a href="project.html">PROJECTS</a>
-        <a href="contact.html">CONTACT</a>
-      </nav>
-
-      <button class="theme-toggle" id="theme-toggle">🌙</button>
-
-      <p class="copyright">Copyright © 2025 All rights reserved.</p>
-    </aside>
-
-    <!-- Main Content -->
-    <main class="main">
-      <div class="content">
-        <div class="avatar">
-          <img src="imgs/avatar.png" alt="Profile">
+<body id="top">
+  <header class="site-header">
+    <div class="wrapper">
+      <nav class="site-nav" aria-label="Main">
+        <button type="button" class="menu-icon" aria-label="Menu" aria-controls="navigation" aria-expanded="false">
+          <i class="fa fa-bars" aria-hidden="true"></i>
+        </button>
+        <div class="trigger" id="navigation">
+          <a class="page-link" href="#bio"><b>Biography</b></a>
+          <a class="page-link" href="#timeline"><b>Experiences</b></a>
+          <a class="page-link" href="#publications"><b>Publications</b></a>
+          <a class="page-link" href="#codebase"><b>GitHub</b></a>
+          <a class="page-link" href="#awards"><b>Honors &amp; Awards</b></a>
+          <a class="page-link" href="#contact"><b>Contact</b></a>
         </div>
-        <p class="iam" style="font-size: 20px;">Wang Haotian</p>
-        <p class="lead">
-          Undergraduate, College of Biomedical Engineering, Sichuan University.
-        </p>
-        <p style="font-size: 18px;">
-          Research Interests: Brain-computer interface, medical information, machine learning, etc.
-        </p>
-      </div>
-    </main>
+      </nav>
+    </div>
+  </header>
 
+  <div id="profile-cover" class="cover shallow-bg">
+    <div id="profile-namecard" class="profile-wrapper wrapper-light">
+      <div id="my-pic" class="profile-col profile-col-1">
+        <img id="profile-avatar" src="imgs/avatar.png" alt="Wang Haotian" class="circle-img border-dark">
+      </div>
+      <div id="my-contact" class="profile-col profile-col-2">
+        <h1 id="my-name">Wang Haotian</h1>
+        <div id="my-title">Tianjin University, <span>Medical School of Tianjin University</span></div>
+        <div id="my-email">wanghaotian70094 [at] foxmail.com</div>
+        <div class="social-media">
+          <a class="icon-button github" href="https://github.com/WHT0909" target="_blank" rel="noopener" aria-label="GitHub">
+            <i class="fa fa-github icon-github" aria-hidden="true"></i><span></span>
+          </a>
+          <a class="icon-button linkedin" href="mailto:wanghaotian70094@foxmail.com" aria-label="Email">
+            <i class="fa fa-envelope icon-linkedin" aria-hidden="true"></i><span></span>
+          </a>
+          <a class="icon-button blog" href="https://www.wht0909.top/" target="_blank" rel="noopener" aria-label="Blog" title="Blog">
+            <i class="fa fa-book" aria-hidden="true"></i><span></span>
+          </a>
+        </div>
+      </div>
+    </div>
   </div>
-  <script src="https://kit.fontawesome.com/6f90f6b6b8.js" crossorigin="anonymous"></script>
-  <script src="script.js"></script>
+
+  <main class="page-content">
+    <div class="wrapper">
+      <section id="bio" class="bio">
+        <h2 class="md-heading"><i class="fa fa-id-card" aria-hidden="true"></i> About</h2>
+        <div class="bio-body">
+          <p>I am a master’s student at the Medical School of Tianjin University. I completed my undergraduate studies at the College of Biomedical Engineering, Sichuan University.</p>
+          <div class="bio-columns">
+            <div>
+              <h3><i class="fa fa-star" aria-hidden="true"></i> <strong>Research Interests:</strong></h3>
+              <ul>
+                <li><b>Brain-computer interface,</b></li>
+                <li><b>medical information,</b></li>
+                <li><b>machine learning, etc.</b></li>
+              </ul>
+            </div>
+            <div id="education">
+              <h3><i class="fa fa-graduation-cap" aria-hidden="true"></i> <strong>Education</strong></h3>
+              <b>Tianjin University · Medical School of Tianjin University</b>
+              <ul><li>Master’s student, <time datetime="2026-09">Sep 2026</time> – Present</li></ul>
+              <b>Sichuan University · College of Biomedical Engineering</b>
+              <ul><li>Undergraduate studies, <time datetime="2022-09">Sep 2022</time> – <time datetime="2026-06">Jun 2026</time></li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="timeline" class="timeline-brief">
+        <h2 class="md-heading"><i class="fa fa-tasks" aria-hidden="true"></i> Research &amp; Projects</h2>
+        <div class="timeline-body">
+          <article class="timeline-item" id="huawei-cup-2026">
+            <div class="timeline-date">
+              <i class="fa fa-trophy" aria-hidden="true"></i>
+              <time datetime="2026">2026</time> Huawei Cup | National&nbsp;Second&nbsp;Prize
+            </div>
+            <h3 class="timeline-title">Robust and Explainable Multimodal Sentiment Analysis</h3>
+            <ul class="project-stack" aria-label="Tech stack">
+              <li>PyTorch</li>
+              <li>BERT</li>
+              <li>openSMILE</li>
+              <li>MediaPipe</li>
+              <li>Shapley Values</li>
+            </ul>
+            <p class="timeline-desc">
+              We aligned each word with the speaker’s tone and facial movements to predict sentiment polarity
+              and intensity in videos. Our model learned to represent missing signals explicitly and adjust
+              the weight of each cue word by word. We combined Shapley values with local masking to trace
+              predictions to specific words, audio segments and video frames.
+            </p>
+            <details class="project-results">
+              <summary>Results on CMU-MOSEI</summary>
+              <p>
+                On 727 test clips, our MADG-TCF-Net ensemble achieved <strong>67.54% accuracy</strong>
+                across three sentiment classes and a mean absolute error of <strong>0.6271</strong>
+                on the −3 to +3 intensity scale.
+              </p>
+              <p>
+                In one ablation, we masked a randomly placed span covering 30% of the transcript.
+                Dynamic gating improved macro-F1 by <strong>2.41 percentage points</strong> over equal weighting.
+              </p>
+              <p>
+                Across 728 validation clips, text received an average of <strong>97.78%</strong> of DGAF’s
+                internal gate weight but accounted for <strong>66.63%</strong> of the absolute Shapley
+                attribution for the predicted class.
+              </p>
+            </details>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">
+              <img class="social-icon" src="imgs/TOXICS_Logo.png" alt="">
+              Dec 2024 – Oct 2025 | Second Responsible
+            </div>
+            <h3 class="timeline-title">Compound / Drug Toxicity Database Construction &amp; Mining</h3>
+            <ul class="project-stack" aria-label="Tech stack">
+              <li>Python</li>
+              <li>Flask</li>
+              <li>MySQL</li>
+              <li>Machine Learning</li>
+            </ul>
+            <p class="timeline-desc">
+              Built a comprehensive online toxicity database with MySQL &amp; Flask; implemented multi-condition query,
+              pagination, CSV export and ML-based toxicity prediction. Collected and cleaned large-scale public data
+              for machine-learning-ready benchmarking.
+            </p>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">
+              <img class="social-icon" src="imgs/iAVP-RFVOT_Logo.png" alt="">
+              Published Jun 2025 | First Author, <em>Biochemistry</em>
+            </div>
+            <h3 class="timeline-title">iAVP-RFVOT: Identify Antiviral Peptides by Random Forest Voting Machine Learning with Unified Manifold Learning Embedded Features</h3>
+            <ul class="project-stack" aria-label="Tech stack">
+              <li>Python</li>
+              <li>Random Forest Voting</li>
+              <li>Manifold Learning</li>
+              <li>Flask</li>
+            </ul>
+            <p class="timeline-desc">
+              Constructed a new benchmark dataset and developed an ensemble-learning antiviral-peptide predictor
+              outperforming SOTA. Deployed a Flask web server with responsive front-end for FASTA upload &amp;
+              visualization.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="publications" class="publications">
+        <h2 class="md-heading">
+          <i class="fa fa-file" aria-hidden="true"></i> Publications
+          <span id="pub-filters" hidden>(<button type="button" class="custom-button" id="show-selected-btn" aria-pressed="false">Show Representative</button> /
+          <button type="button" class="custom-button" id="show-all-btn" aria-pressed="true">Show All</button>)</span>
+        </h2>
+        <div class="pub-list">
+          <article class="pub" data-selected="true">
+            <div class="pub-left">
+              <a class="pub-figure" href="imgs/iAVP-RFVOT.png" target="_blank" rel="noopener">
+                <img src="imgs/iAVP-RFVOT.png" width="1774" height="887" loading="lazy"
+                     alt="View the full-size iAVP-RFVOT antiviral peptide identification diagram">
+              </a>
+            </div>
+            <div class="pub-right">
+              <h3 class="title">iAVP-RFVOT: Identify Antiviral Peptides by Random Forest Voting Machine Learning with Unified Manifold Learning Embedded Features.</h3>
+              <div class="authors"><strong>Wang H</strong>, Li R, Yu Q, Jiang L, Luo X, Zou Q, Lv Z:</div>
+              <div class="publish"><span class="place"><em>Biochemistry</em> 2025, 64(14):3137-3147.</span></div>
+            </div>
+          </article>
+          <article class="pub" data-selected="false">
+            <div class="pub-left">
+              <a class="pub-figure" href="imgs/AOPxSVM.png" target="_blank" rel="noopener">
+                <img src="imgs/AOPxSVM.png" width="2172" height="724" loading="lazy"
+                     alt="View the full-size AOPxSVM antioxidant peptide identification diagram">
+              </a>
+            </div>
+            <div class="pub-right">
+              <h3 class="title">AOPxSVM: A Support Vector Machine for Identifying Antioxidant Peptides Using a Block Substitution Matrix and Amino Acid Composition, Transformation, and Distribution Embeddings.</h3>
+              <div class="authors">Li R, <strong>Wang H</strong>, Yu Q, Cai J, Jiang L, Luo X, Zou Q, Lv Z.</div>
+              <div class="publish"><span class="place"><em>Foods</em>. 2025 Jun 6;14(12):2014.</span></div>
+              <div class="tags">doi: <a class="tag" href="https://doi.org/10.3390/foods14122014">10.3390/foods14122014</a>. PMID: <a class="tag" href="https://pubmed.ncbi.nlm.nih.gov/40565623/">40565623</a>; PMCID: <a class="tag" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12192177/">PMC12192177</a>.</div>
+            </div>
+          </article>
+          <article class="pub" data-selected="false">
+            <div class="pub-left">
+              <a class="pub-figure" href="imgs/iACP-SEI.png" target="_blank" rel="noopener">
+                <img src="imgs/iACP-SEI.png" width="2172" height="724" loading="lazy"
+                     alt="View the full-size iACP-SEI anticancer peptide identification diagram">
+              </a>
+            </div>
+            <div class="pub-right">
+              <h3 class="title">iACP-SEI: An Anticancer Peptide Identification Method Incorporating Sequence Evolutionary Information.</h3>
+              <div class="authors">Zheng, B., Li, R., <strong>Wang, H.</strong>, Wang, S., Peng, S., Li, M., Jiang, L., &amp; Lv, Z. (2025).</div>
+              <div class="publish"><span class="place"><em>Journal of Data Science and Intelligent Systems</em>.</span></div>
+              <div class="tags"><a class="tag" href="https://doi.org/10.47852/bonviewJDSIS52024821">https://doi.org/10.47852/bonviewJDSIS52024821</a></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="codebase" class="bio">
+        <div class="bio-body">
+          <h2 class="md-heading"><i class="fa fa-tasks" aria-hidden="true"></i> GitHub</h2>
+          <div class="card-container">
+            <article class="github-card">
+              <div>
+                <a class="repo-link" href="https://github.com/WHT0909/PaperFinding" target="_blank" rel="noopener">WHT0909/<strong>PaperFinding</strong></a>
+                <span class="label">1. PaperFinding</span>
+              </div>
+              <div class="description">Biomedical literature retrieval system, featuring the built-in intelligent Q&amp;A assistant Deepseek</div>
+              <div class="meta">
+                <span><span class="dot"></span>Python · Flask · Elasticsearch</span>
+                <a href="https://github.com/WHT0909/PaperFinding" target="_blank" rel="noopener">View Code</a>
+              </div>
+            </article>
+            <article class="github-card">
+              <div>
+                <a class="repo-link" href="https://github.com/wht0909/LungVision" target="_blank" rel="noopener">wht0909/<strong>LungVision</strong></a>
+                <span class="label">2. LungVision</span>
+              </div>
+              <div class="description">Chest X-Ray image processing software, integrating 5 image enhancement and 5 image segmentation algorithms for detecting lesion areas</div>
+              <div class="meta">
+                <span><span class="dot"></span>Python · Image Processing</span>
+                <a href="https://github.com/wht0909/LungVision" target="_blank" rel="noopener">View Code</a>
+              </div>
+            </article>
+            <article class="github-card">
+              <div>
+                <a class="repo-link" href="https://github.com/shangshulin/MyPhotoshop" target="_blank" rel="noopener">shangshulin/<strong>MyPhotoshop</strong></a>
+                <span class="label">3. HaBaGa</span>
+              </div>
+              <div class="description">Medical image processing tool developed using the MFC framework</div>
+              <div class="meta">
+                <span><span class="dot"></span>C / C++ · MFC</span>
+                <a href="https://github.com/shangshulin/MyPhotoshop" target="_blank" rel="noopener">View Code</a>
+              </div>
+            </article>
+            <article class="github-card">
+              <div>
+                <a class="repo-link" href="https://github.com/WHT0909/TOXICS-Webserver" target="_blank" rel="noopener">WHT0909/<strong>TOXICS-Webserver</strong></a>
+                <span class="label">4. TOXICS</span>
+              </div>
+              <div class="description">Compound/Drug toxicology database system</div>
+              <div class="meta">
+                <span><span class="dot"></span>MySQL · Machine Learning · Web Design</span>
+                <a href="https://github.com/WHT0909/TOXICS-Webserver" target="_blank" rel="noopener">View Code</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="awards" class="bio">
+        <h2 class="md-heading"><i class="fa fa-tasks" aria-hidden="true"></i> Awards &amp; Competitions</h2>
+        <ul>
+          <li><a href="#huawei-cup-2026">2026 Huawei Cup</a> · 23rd China Postgraduate Mathematical Contest in Modeling – National Second Prize</li>
+          <li>16th National College Mathematics Competition (Non-Math A) – Provincial Second Prize</li>
+          <li>16th Lanqiao Cup Software Contest (C/C++ Group A) – Provincial Third Prize</li>
+          <li>2024 - 2025 Sichuan University Second-Class Scholarship (Single Subject)</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="wrapper">
+      <div class="footer-col-wrapper">
+        <div class="footer-col footer-col-1">
+          <ul class="contact-list">
+            <li>Contact Me</li>
+            <li>Email: <a href="mailto:wanghaotian70094@foxmail.com">wanghaotian70094 [at] foxmail.com</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-col-2">
+          <a class="icon-button github" href="https://github.com/WHT0909" aria-label="GitHub" target="_blank" rel="noopener">
+            <i class="fa fa-github icon-github" aria-hidden="true"></i><span></span>
+          </a>
+          <button type="button" id="theme-toggle" aria-label="Dark mode" aria-pressed="false" hidden><i class="fa fa-moon" aria-hidden="true"></i></button>
+        </div>
+        <div class="footer-col footer-col-3">
+          Copyright © 2025 All rights reserved.<br>
+          Template by <a href="https://github.com/Jun-CEN/Jun-CEN.github.io">Jun CEN</a> and <a href="https://leoyuan.site/">Zeqing Yuan</a>.<br>
+          <a href="https://commons.wikimedia.org/wiki/File:Qingnian_Lake_of_Tianjin_University_2015-08-04.jpg">Tianjin University, Qingnian Lake</a> by Amazingloong
+          (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped to fit).
+        </div>
+      </div>
+    </div>
+  </footer>
+  <a class="back-to-top" href="#top" aria-label="Back to top">Top</a>
 </body>
 </html>
